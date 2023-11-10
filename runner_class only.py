@@ -1,8 +1,10 @@
+import utils.session
 import pygame
 from sys import exit
 from random import randint, choice
 import serial
 
+import utils.transport
 ser = serial.Serial('COM11', 9600)
 
 
